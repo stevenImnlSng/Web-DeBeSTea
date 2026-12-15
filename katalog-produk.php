@@ -80,39 +80,43 @@ if (!$resultProduk) {
       
 
       .product-info {
-        position: relative;
-        padding: 8px 6px;
-        min-height: 95px;
-      }
+    position: relative;
+    padding: 12px 10px;
+    min-height: 120px;
+    display: flex;
+    flex-direction: column;
+}
 
-      .product-name {
-        margin: 0;
-        font-size: 15px;
-        font-weight: 600;
-        color: #000;
-      }
+.product-name {
+    margin: 0;
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 1.5;
+    color: #000;
+}
 
-      .product-price {
-        margin: 18px 0 0;
-        font-size: 15px;
-        font-weight: 600;
-        color: #000;
-      }
+.product-price {
+    margin: 22px 0 0;
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 1.5;
+    color: #000;
+}
 
-      .order-btn {
-        position: absolute;
-        right: 6px;
-        bottom: 6px;
-        padding: 1px 12px;
-        font-size: 14px;
-        font-weight: 600;
-        color: #000;
-        text-decoration: none;
-        background: #e9e6e0;
-        border: 1px solid #000;
-        border-radius: 8px;
-        transition: background 0.2s;
-      }
+.order-btn {
+    position: absolute;
+    right: 10px;
+    bottom: 5px;
+    padding: 7px 18px;
+    font-size: 17px;
+    font-weight: 600;
+    line-height: 1.4;
+    color: #000;
+    text-decoration: none;
+    background: #e9e6e0;
+    border: 1px solid #000;
+    border-radius: 8px;
+}
 
       .order-btn:hover,
       .order-btn:focus-visible {
@@ -144,6 +148,13 @@ if (!$resultProduk) {
         width: 100%;
     }
 }
+
+.product-info .order-btn {
+    font-size: 17px !important;
+    padding: 4px 18px !important;
+    font-weight: 600;
+}
+
     </style>
 </head>
 

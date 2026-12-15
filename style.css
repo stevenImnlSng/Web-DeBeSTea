@@ -1,3 +1,20 @@
+/* Memanggil font Blend Serif */
+@font-face {
+    font-family: 'Argue DEMO';
+    src: url('fonts/Argue DEMO.otf') format('opentype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+/* Font khusus judul utama */
+.hero-title {
+    font-family: 'Argue DEMO', serif;
+    font-size: 52px;
+    font-weight: normal;
+    line-height: 1.15;
+    color: #064B36;
+}
+
 
 @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
 
@@ -22,7 +39,7 @@ html {
 body {
   margin: 0;
   color: var(--ink);
-  background: #fff;
+  background: #ffffff;
   font-family: 'Poppins', Arial, sans-serif;
 }
 
@@ -892,4 +909,237 @@ h1, h2, p {
     grid-template-columns: 100px 1fr;
     font-size: 12px;
   }
+}
+/* Regular */
+@font-face {
+    font-family: 'Alte Haas Grotesk';
+    src: url('fonts/AlteHaasGroteskRegular.ttf') format('truetype');
+    font-weight: 400;
+}
+
+/* Bold */
+@font-face {
+    font-family: 'Alte Haas Grotesk';
+    src: url('fonts/AlteHaasGroteskBold.ttf') format('truetype');
+    font-weight: 700;
+}
+
+.hero-copy .btn {
+    font-family: 'Alte Haas Grotesk', sans-serif;
+    font-weight: 700;
+}
+
+
+
+/* =====================================
+   HERO - FRAME FOTO PRODUK
+===================================== */
+
+.hero {
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    gap: 48px;
+    align-items: center;
+    padding-top: 65px;
+    padding-bottom: 80px;
+}
+
+.hero-copy {
+    max-width: 550px;
+}
+
+.hero-title {
+    line-height: 1.05;
+}
+
+/* FRAME FOTO PRODUK */
+.arch-frame {
+    width: 100%;
+    max-width: 420px;
+    height: 580px;
+
+    border-radius: 220px 220px 25px 25px;
+    overflow: hidden;
+
+    background: linear-gradient(
+        160deg,
+        #c9d3bc,
+        #8ea07f
+    );
+
+    box-shadow: 0 24px 50px rgba(31, 61, 43, 0.18);
+
+    justify-self: center;
+}
+
+.arch-frame img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+}
+
+
+/* =====================================
+   STORY - KARTU INFORMASI
+===================================== */
+
+.story {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    padding-top: 20px;
+    padding-bottom: 40px;
+}
+
+.story-card {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 55px;
+    align-items: center;
+
+    padding: 48px;
+    border-radius: 20px; /* Membuat sudut melengkung */
+
+    background: #f6f7f5;
+    box-shadow: 0 12px 36px rgba(31, 61, 43, 0.08);
+}
+
+/* Membalik posisi gambar dan teks */
+.story-card.reverse .story-image {
+    order: 2;
+}
+
+.story-image {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    overflow: hidden;
+    border-radius: 22px;
+
+    background: linear-gradient(
+        135deg,
+        #d3dbc7,
+        #9fb08f
+    );
+}
+
+.story-image img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+}
+
+.story-copy h2 {
+    color: #1f3d2b;
+    font-size: clamp(28px, 3.5vw, 42px);
+    line-height: 1.15;
+    margin-bottom: 18px;
+}
+
+.story-copy p {
+    color: #22302a;
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+
+/* =====================================
+   RESPONSIVE
+===================================== */
+
+@media (max-width: 820px) {
+
+    .hero {
+        grid-template-columns: 1fr;
+        gap: 35px;
+        padding-top: 45px;
+    }
+
+    .arch-frame {
+        max-width: 340px;
+    }
+
+    .story-card {
+        grid-template-columns: 1fr;
+        padding: 28px;
+        gap: 25px;
+    }
+
+    .story-card.reverse .story-image {
+        order: 0;
+    }
+
+    .story-copy h2 {
+        font-size: 30px;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .story-card {
+        padding: 20px;
+        border-radius: 22px;
+    }
+
+    .story-image {
+        border-radius: 16px;
+    }
+
+}
+
+/* HERO FULL WIDTH */
+.hero.section-wrap {
+    width: 100%;
+    max-width: none;
+    margin-left: 0;
+    margin-right: 0;
+
+    min-height: calc(100vh - 95px);
+
+    padding: 50px 8%;
+
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    align-items: center;
+
+    box-sizing: border-box;
+    background: #ffffff;
+}
+
+/* HERO TEXT - UKURAN DAN POSISI */
+
+.hero-copy {
+    max-width: 650px;
+    margin-left: 35px;
+    transform: translateY(-10px);
+}
+
+.hero-title {
+    font-size: clamp(55px, 5.2vw, 78px);
+    line-height: 1.05;
+    max-width: 650px;
+    margin-bottom: 25px;
+}
+
+.hero-copy .eyebrow {
+    font-size: 16px;
+    margin-bottom: 12px;
+}
+
+.hero-copy p:not(.eyebrow) {
+    font-size: 20px;
+    line-height: 1.7;
+    max-width: 520px;
+}
+
+.hero-copy .btn {
+    margin-top: 15px;
+}
+
+.hero.section-wrap {
+    align-items: center;
+    padding-left: 8%;
+    padding-right: 8%;
 }
