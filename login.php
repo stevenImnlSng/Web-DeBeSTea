@@ -1,6 +1,7 @@
 <?php
 require __DIR__ . '/includes/config.php';
-if (user()) redirect(home_for_role(user()['peran']));
+if (user())
+    redirect(home_for_role(user()['peran']));
 
 $error = '';
 $email = '';
@@ -39,17 +40,17 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 
 $title = 'Login';
 $bare = true;
-$back = 'index.html';
 require __DIR__ . '/includes/header.php';
 ?>
 <form class="auth-box" method="post" novalidate>
-  <h1>Login form</h1>
-  <?php if ($error): ?><div class="alert alert-error" style="width:100%;margin:0 0 20px"><?= e($error) ?></div><?php endif; ?>
-  <?= csrf_field() ?>
-  <input type="email" name="email" placeholder="Email" value="<?= e($email) ?>" required autocomplete="email">
-  <input type="password" name="password" placeholder="Password" required autocomplete="current-password">
-  <button class="btn btn-block" type="submit">Login</button>
-  <p class="note">Belum punya akun? <a href="<?= url('daftar.php') ?>"><b>Daftar di sini</b></a></p>
-  <p class="note">Dengan masuk, Anda menyetujui <a href="<?= url('kebijakan.php#terms') ?>"><u>Terms of Service</u></a> dan <a href="<?= url('kebijakan.php#privacy') ?>"><u>Privacy Policy</u></a> kami.</p>
+    <h1>Login form</h1>
+    <?php if ($error): ?>
+        <div class="alert alert-error" style="width:100%;margin:0 0 20px"><?= e($error) ?></div><?php endif; ?>
+    <?= csrf_field() ?>
+    <input type="email" name="email" placeholder="Email" value="<?= e($email) ?>" required autocomplete="email">
+    <input type="password" name="password" placeholder="Password" required autocomplete="current-password">
+    <button class="btn btn-block" type="submit">Login</button>
+    <p class="note">Belum punya akun? <a href="<?= url('daftar.php') ?>"><b>Daftar di sini</b></a></p>
+    <p class="note">Dengan masuk, Anda menyetujui ketentuan penggunaan dan kebijakan privasi DeBSTea.</p>
 </form>
 <?php require __DIR__ . '/includes/footer.php'; ?>

@@ -1143,3 +1143,86 @@ h1, h2, p {
     padding-left: 8%;
     padding-right: 8%;
 }
+
+
+
+/* ===== Dropdown Akun Pelanggan ===== */
+.account-menu {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+}
+
+.account-trigger {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  border: none;
+  background-color: #a3b094; /* bisa disesuaikan dengan warna tema */
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  padding: 0;
+}
+
+.account-trigger img {
+  width: 22px;
+  height: 22px;
+  object-fit: contain;
+}
+
+.account-dropdown {
+  display: none;
+  position: absolute;
+  top: calc(100% + 10px);
+  right: 0;
+  min-width: 230px;
+  background-color: #ffffff;
+  border: 1px solid #e2e4de;
+  border-radius: 10px;
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.1);
+  padding: 14px 0;
+  z-index: 1000;
+}
+
+.account-dropdown.is-open {
+  display: block;
+}
+
+.account-header {
+  padding: 0 18px 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.account-greeting {
+  font-size: 16px;
+  font-weight: 700;
+  color: #111111;
+}
+
+.account-role {
+  font-size: 14px;
+  color: #6b7280;
+}
+
+.account-divider {
+  height: 1px;
+  background-color: #eceeed;
+  margin: 4px 0 6px;
+}
+
+.account-item {
+  display: block;
+  padding: 10px 18px;
+  font-size: 15px;
+  color: #111111;
+  text-decoration: none;
+  transition: background-color 0.15s ease;
+}
+
+.account-item:hover {
+  background-color: #f5f6f3;
+}

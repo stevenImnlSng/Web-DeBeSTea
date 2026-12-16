@@ -161,17 +161,17 @@ if (!$resultProduk) {
 <body>
 
   <header class="site-header">
-      <a class="brand" href="index.html">
+      <a class="brand" href="index.php">
           <img src="images/logo.png?v=2" alt="Logo DeBSTea" class="brand-logo">
       </a>
 
     <button class="menu-toggle" aria-label="Buka menu" aria-expanded="false">☰</button>
 
     <nav class="main-nav">
-      <a href="index.html">Home</a>
-      <a href="informasi-produk.html">Informasi Produk</a>
+      <a href="index.php">Home</a>
+      <a href="informasi-produk.php">Informasi Produk</a>
       <a class="active" href="katalog-produk.php">Katalog Produk</a>
-      <a href="informasi-stokis.html">Informasi Stokis</a>
+      <a href="informasi-stok.php">Informasi Stok</a>
     </nav>
 
     <a class="account" href="login.php" aria-label="Akun">
@@ -244,7 +244,7 @@ if (!$resultProduk) {
   <footer class="site-footer" id="footer">
 
     <div class="footer-brand">
-      <a class="brand footer-logo" href="index.html">
+      <a class="brand footer-logo" href="index.php">
         <img src="images/logo.png?v=2" alt="Logo DeBSTea" class="brand-logo">
       </a>
 
@@ -260,10 +260,10 @@ if (!$resultProduk) {
 
     <div class="footer-links">
       <h3>EXPLORE</h3>
-      <a href="index.html">Home</a>
-      <a href="informasi-produk.html">Informasi Produk</a>
+      <a href="index.php">Home</a>
+      <a href="informasi-produk.php">Informasi Produk</a>
       <a href="katalog-produk.php">Katalog Produk</a>
-      <a href="informasi-stokis.html">Informasi Stokis</a>
+      <a href="informasi-stok.php">Informasi Stok</a>
     </div>
 
   </footer>

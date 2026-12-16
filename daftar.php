@@ -40,7 +40,7 @@ require __DIR__ . '/includes/header.php';
   <input type="email" name="email" placeholder="Email" value="<?= e($old['email']) ?>" required>
   <input type="password" name="password" placeholder="Password" required minlength="8">
   <button class="btn btn-block" type="submit">Sign up</button>
-  <p class="note">By signing up, you agree to our <a href="<?= url('kebijakan.php#terms') ?>"><u>Terms of Service</u></a> and <a href="<?= url('kebijakan.php#privacy') ?>"><u>Privacy Policy</u></a>.</p>
+  <p class="note">Dengan mendaftar, Anda menyetujui ketentuan penggunaan dan kebijakan privasi DeBSTea.</p>
   <p class="note">Sudah punya akun? <a href="<?= url('login.php') ?>"><b>Login</b></a></p>
 </form>
 <?php require __DIR__ . '/includes/footer.php'; ?>

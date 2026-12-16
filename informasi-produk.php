@@ -1,23 +1,27 @@
+<?php
+$pageTitle = 'Informasi Produk | DeBSTea';
+$activePage = 'produk';
+?>
 <!DOCTYPE html>
 <html lang="id">
 
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Informasi Produk | DeBSTea</title>
+  <title><?= htmlspecialchars($pageTitle); ?></title>
   <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
   <header class="site-header">
-    <a class="brand" href="index.html">
+    <a class="brand" href="index.php">
       <img src="images/logo.png?v=2" alt="Logo DeBSTea" class="brand-logo">
     </a>
     <nav class="main-nav">
-      <a href="index.html">Home</a>
-      <a class="active" href="informasi-produk.html">Informasi Produk</a>
+      <a href="index.php">Home</a>
+      <a class="active" href="informasi-produk.php">Informasi Produk</a>
       <a href="katalog-produk.php">Katalog Produk</a>
-      <a href="informasi-stokis.html">Informasi Stokis</a>
+      <a href="informasi-stok.php">Informasi Stok</a>
     </nav>
     <a class="account" href="login.php" aria-label="Akun">
       <img src="images/login.png" alt="Akun">
@@ -66,7 +70,7 @@
 
   <footer class="site-footer" id="footer">
     <div class="footer-brand">
-      <a class="brand footer-logo" href="index.html"><img src="images/logo.png?v=2" alt="Logo DeBSTea" class="brand-logo"></a>
+      <a class="brand footer-logo" href="index.php"><img src="images/logo.png?v=2" alt="Logo DeBSTea" class="brand-logo"></a>
       <p>A Sip of Pure Serenity</p>
       <div class="socials">
         <a href="#" aria-label="Facebook">f</a>
@@ -77,10 +81,10 @@
     </div>
     <div class="footer-links">
       <h3>EXPLORE</h3>
-      <a href="index.html">Home</a>
-      <a href="informasi-produk.html">Informasi Produk</a>
+      <a href="index.php">Home</a>
+      <a href="informasi-produk.php">Informasi Produk</a>
       <a href="katalog-produk.php">Katalog Produk</a>
-      <a href="informasi-stokis.html">Informasi Stokis</a>
+      <a href="informasi-stok.php">Informasi Stok</a>
     </div>
   </footer>
   <script src="script.js"></script>
