@@ -171,10 +171,10 @@ if (!$resultProduk) {
       <a href="index.html">Home</a>
       <a href="informasi-produk.html">Informasi Produk</a>
       <a class="active" href="katalog-produk.php">Katalog Produk</a>
-      <a href="informasi-stok.html">Informasi Stok</a>
+      <a href="informasi-stokis.html">Informasi Stokis</a>
     </nav>
 
-    <a class="account" href="login.html" aria-label="Akun">
+    <a class="account" href="login.php" aria-label="Akun">
         <img src="images/login.png" alt="Akun">
     </a>
   </header>
@@ -263,7 +263,7 @@ if (!$resultProduk) {
       <a href="index.html">Home</a>
       <a href="informasi-produk.html">Informasi Produk</a>
       <a href="katalog-produk.php">Katalog Produk</a>
-      <a href="informasi-stok.html">Informasi Stok</a>
+      <a href="informasi-stokis.html">Informasi Stokis</a>
     </div>
 
   </footer>
