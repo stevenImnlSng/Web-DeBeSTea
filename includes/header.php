@@ -47,7 +47,7 @@ function icon(string $n): string
 <body>
   <?php if (!empty($bare)): ?>
     <header class="bar-header">
-      <a href="<?= url($back ?? 'index.html') ?>" class="back-btn" aria-label="Kembali"><?= icon('back') ?></a>
+      <a href="<?= url($back ?? 'index.php') ?>" class="back-btn" aria-label="Kembali"><?= icon('back') ?></a>
       <h1><?= e($title) ?></h1>
     </header>
   <?php else: ?>

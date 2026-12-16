@@ -87,7 +87,7 @@ function home_for_role(string $peran): string
 {
     return in_array($peran, ['admin', 'staf', 'pemilik'], true)
         ? 'admin/index.php'
-        : 'index.html';
+        : 'index.php';
 }
 
 
