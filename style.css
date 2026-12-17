@@ -1226,3 +1226,136 @@ h1, h2, p {
 .account-item:hover {
   background-color: #f5f6f3;
 }
+
+
+/* ===== GALERI INFORMASI PRODUK ===== */
+
+.product-overview {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 55px;
+  align-items: start;
+}
+
+.product-info .product-gallery {
+  width: 100%;
+  max-width: 480px;
+}
+
+/* FOTO UTAMA */
+.product-info .product-main-image {
+  width: 100%;
+  height: 390px;
+  max-width: 480px;
+  min-height: unset;
+  overflow: hidden;
+  border-radius: 8px;
+  background: #f3f3ef;
+}
+
+.product-info .product-main-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+}
+
+/* THUMBNAIL */
+.product-info .thumbnails {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-top: 16px;
+}
+
+.product-info .thumbnails .thumbnail-item {
+  width: 92px;
+  height: auto;
+  flex: 0 0 92px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+}
+
+.product-info .thumbnails .thumbnail-item img {
+  width: 85px;
+  height: 85px;
+  object-fit: cover;
+  border-radius: 6px;
+  display: block;
+}
+
+.product-info .thumbnails .thumbnail-item span {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--green);
+  text-align: center;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .product-overview {
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+
+  .product-info .product-gallery {
+    max-width: 100%;
+  }
+
+  .product-info .product-main-image {
+    height: 320px;
+  }
+}
+
+
+/* MEMPERBAIKI POSISI DETAIL PRODUK */
+.product-info .product-overview {
+  display: grid;
+  grid-template-columns: 480px minmax(0, 1fr);
+  gap: 55px;
+  align-items: start;
+  width: 100%;
+}
+
+.product-info .product-details {
+  display: block;
+  visibility: visible;
+  opacity: 1;
+  width: 100%;
+  max-width: 550px;
+  color: #222;
+  padding-top: 0;
+}
+
+.product-info .product-details .eyebrow {
+  color: var(--sage-dark);
+}
+
+.product-info .product-details h1 {
+  color: var(--green);
+  font-size: 32px;
+  margin: 0 0 32px;
+}
+
+.product-info .detail-line {
+  display: grid;
+  grid-template-columns: 125px 1fr;
+  gap: 16px;
+  padding: 15px 0;
+  border-bottom: 1px solid #d7d7d1;
+  font-size: 14px;
+  color: #222;
+}
+
+@media (max-width: 900px) {
+  .product-info .product-overview {
+    grid-template-columns: 1fr;
+  }
+
+  .product-info .product-details {
+    max-width: 100%;
+  }
+}
